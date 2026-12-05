@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "shubh",
+    "username": "afkbot",
     "password": "",
     "type": "offline"
   },
   "server": {
     "ip": "148.113.0.7",
-    "port": 23090,
+    "port": 15945,
     "version": "1.21.1"
   },
   "position": {
